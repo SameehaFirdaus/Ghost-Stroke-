@@ -1,0 +1,6 @@
+{
+  "name": "StrokeLSTM — Trajectory Completion Lab",
+  "description": "PyTorch LSTM hand-drawn trajectory and stroke completion lab with live autoregressive rollout, loss telemetry, and downloadable comparison figures and animated GIFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
